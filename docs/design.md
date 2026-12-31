@@ -4,9 +4,8 @@ Date: 2026-12-31. Status: approved.
 
 ## Why
 
-Insify customers in the Netherlands can cancel a policy online, but the contact page tells them to send a change by
-WhatsApp or email. The German and French sites do the same. Midterm is a small, unofficial demo of self-service
-mid-term changes that works across countries.
+Small businesses can often cancel a policy online, but a change still has to be sent as a message or an email.
+Midterm is a small demo of self-service mid-term changes that works across countries.
 
 ## The visitor's journey
 
@@ -20,7 +19,7 @@ mid-term changes that works across countries.
 
 | Part | Job |
 | --- | --- |
-| Claude | Turns the message into structured fields, each with a quote. Nothing else |
+| AI | Turns the message into structured fields, each with a quote. Nothing else |
 | Core rules | Check quotes, do the arithmetic, accept or refer, set the price |
 | Customer | Corrects and confirms. Nothing changes before that |
 
@@ -55,7 +54,7 @@ The visitor's message is never stored. Each visitor has a random id in an http-o
 
 ## Failure behaviour
 
-- Claude fails, refuses, times out or the daily cap is reached: the customer edits the same fields by hand.
+- The AI call fails, refuses, times out or the daily cap is reached: the customer edits the same fields by hand.
 - A quote is not in the message: that value is dropped and the field is marked as unclear.
 - The policy changed in another tab: confirmation is refused and the page reloads the latest version.
 - Supabase is not configured: local development uses memory. Production returns an error instead.
@@ -63,11 +62,11 @@ The visitor's message is never stored. Each visitor has a random id in an http-o
 ## Look
 
 White background, green `#8CE75E`, deep purple `#2D1051`, purple `#6F3EAC`, text `#030A00`, borders `#E6E6E6`.
-Cards have a 20px radius and buttons 8px. No Insify logo. A visible note says it is an unofficial demo.
+Cards have a 20px radius and buttons 8px. The footer says who built it and that the sample data is made up.
 
 ## Tests
 
-Only what would be costly to get wrong: pricing, accept/refer rules, and checks on what Claude returns.
+Only what would be costly to get wrong: pricing, accept/refer rules, and checks on what the AI returns.
 
 ## Out of scope
 

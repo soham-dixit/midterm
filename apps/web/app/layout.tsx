@@ -7,7 +7,7 @@ const figtree = Figtree({ subsets: ["latin"], variable: "--font-figtree" });
 
 export const metadata: Metadata = {
   title: "Midterm: change your business policy yourself",
-  description: "An unofficial demo of self-service mid-term policy changes in the Netherlands, Germany and France.",
+  description: "A demo of self-service mid-term policy changes in the Netherlands, Germany and France.",
   robots: { index: false },
 };
 

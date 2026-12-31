@@ -1,6 +1,6 @@
 # Midterm
 
-An unofficial demo of self-service mid-term policy changes for small businesses in the Netherlands, Germany and France.
+A demo of self-service mid-term policy changes for small businesses in the Netherlands, Germany and France.
 You write what changed in your own language, check the proposed change, see the price and confirm.
 
 Live demo: https://midterm-demo-sigma.vercel.app
@@ -9,7 +9,7 @@ Live demo: https://midterm-demo-sigma.vercel.app
 
 | Part       | Job                                                                             |
 | ---------- | ------------------------------------------------------------------------------- |
-| Claude     | Turns the message into structured fields, each with a quote. Nothing else.      |
+| AI         | Turns the message into structured fields, each with a quote. Nothing else.      |
 | Core rules | Check quotes, do the arithmetic, accept or refer, set the price.                |
 | Customer   | Corrects and confirms. Nothing changes before that.                             |
 
@@ -17,7 +17,7 @@ The server repeats every rule and price at confirmation. It never trusts a price
 
 ## Layout
 
-- `packages/core`: pure domain logic (pricing, rules, checks on what Claude returns). Start here.
+- `packages/core`: pure domain logic (pricing, rules, checks on what the AI returns). Start here.
 - `apps/web`: Next.js page and API routes.
 - `supabase/migrations`: tables and the two database functions.
 
