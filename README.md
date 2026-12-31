@@ -3,6 +3,8 @@
 An unofficial demo of self-service mid-term policy changes for small businesses in the Netherlands, Germany and France.
 You write what changed in your own language, check the proposed change, see the price and confirm.
 
+Live demo: https://midterm-demo-sigma.vercel.app
+
 ## Who decides
 
 | Part       | Job                                                                             |
